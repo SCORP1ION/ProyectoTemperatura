@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "257031397238",
+    "firebase_url": "https://proyectoclima-7aeec-default-rtdb.firebaseio.com",
+    "project_id": "proyectoclima-7aeec",
+    "storage_bucket": "proyectoclima-7aeec.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:257031397238:android:6a7e6910ee18a204f9e457",
+        "android_client_info": {
+          "package_name": "tec.scorpion.proyectTemperature"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZ04Y6s5cMaz0KhUDxnBVmtdHoPvrRKB8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

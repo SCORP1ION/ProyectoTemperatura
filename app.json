@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "temperaturaApp",
+    "slug": "temperaturaApp",
+    "version": "1.0.0",
+    "android": {
+      "package": "tec.scorpion.proyectTemperature"
+    }
+  },
+  "name": "temperaturaApp"
+}
